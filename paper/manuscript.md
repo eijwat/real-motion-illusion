@@ -187,7 +187,9 @@ The measurements for all 130 networks, the 80 networks trained in this study, an
 
 ## Acknowledgments
 
-Claude (Anthropic) was used to run the analyses, to write the code, and to draft the manuscript. The author is responsible for the content. (Funding: to be added by the author.)
+This work was supported by the Ministry of Education, Culture, Sports, Science and Technology (MEXT), Japan, through SPReAD (Supporting Pioneering Research through AI for 1,000 Discovery challenges), and by the Japan Society for the Promotion of Science (JSPS) through KAKENHI Grants-in-Aid for Scientific Research (B) and (C).
+
+Claude (Anthropic) was used to run the analyses, to write the code, and to draft the manuscript. The author is responsible for the content.
 
 ## Supplementary material
 
