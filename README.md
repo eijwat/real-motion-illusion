@@ -65,7 +65,7 @@ This study grew out of [Perception Conjectures](https://github.com/eijwat/Percep
 
 The search ended on 30 December 2026 with one hypothesis, listed there as PC-004: *individuals that report the direction of real motion more accurately also show a larger illusion in a static snake pattern.* The present repository contains the evidence for this hypothesis from the connectome-based networks, rewritten as an independent study. Tests in living flies and in humans are left for future work.
 
-The original project is written in Japanese. It also records the candidates that were rejected and the order in which the analyses were made.
+The original project is written in Japanese, with a README in English and Japanese. It also records the candidates that were rejected and the order in which the analyses were made.
 
 ## License
 
