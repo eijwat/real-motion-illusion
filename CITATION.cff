@@ -6,5 +6,6 @@ authors:
   - family-names: Watanabe
     given-names: Eiji
     orcid: "https://orcid.org/0000-0001-9089-8122"
+doi: "10.5281/zenodo.25818848"
 repository-code: "https://github.com/eijwat/real-motion-illusion"
 version: "1.0.1"

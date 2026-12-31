@@ -183,7 +183,7 @@ In 130 networks based on the connectome of the fly visual system, networks that 
 
 ## Data and code availability
 
-The measurements for all 130 networks, the 80 networks trained in this study, and all code for the stimuli, the training, the analysis, and the figures are available at https://github.com/eijwat/real-motion-illusion and are archived at Zenodo. The published networks are distributed with FlyVis (https://github.com/TuragaLab/flyvis).
+The measurements for all 130 networks, the 80 networks trained in this study, and all code for the stimuli, the training, the analysis, and the figures are available at https://github.com/eijwat/real-motion-illusion and are archived at Zenodo (https://doi.org/10.5281/zenodo.25818848; this DOI resolves to the latest archived version). The published networks are distributed with FlyVis (https://github.com/TuragaLab/flyvis).
 
 ## Acknowledgments
 

@@ -4,6 +4,8 @@ Data, trained networks, and code for the paper
 
 > Eiji Watanabe. *Connectome-constrained networks that report real motion more accurately show larger illusory motion in static patterns.* (arXiv link to be added)
 
+Archived at Zenodo: [10.5281/zenodo.25818848](https://doi.org/10.5281/zenodo.25818848) (this DOI resolves to the latest version)
+
 **Main result.** We compared 130 networks that share the wiring of the fly visual system ([FlyVis](https://github.com/TuragaLab/flyvis)) and differ only in their training. Networks that report the direction of real motion more accurately also give a larger rotational response to a static snake pattern (rank correlation 0.68). The relation is weaker for a static control pattern (0.23).
 
 ![Direction accuracy for real motion and responses to static patterns](figures/figure3.png)
