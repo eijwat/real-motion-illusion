@@ -3,7 +3,7 @@ title: "Connectome-constrained networks that report real motion more accurately 
 author:
   - "Eiji Watanabe"
   - "Laboratory of Neurophysiology, National Institute for Basic Biology, Okazaki, Japan"
-  - "ORCID 0000-0001-9089-8122"
+  - "eijwat@gmail.com ⋅ ORCID 0000-0001-9089-8122"
 date: "1 January 2027"
 lang: en
 ---
