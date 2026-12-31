@@ -1,7 +1,10 @@
 ---
 title: "Connectome-constrained networks that report real motion more accurately show larger illusory motion in static patterns"
-author: "Eiji Watanabe"
-date: "31 December 2026"
+author:
+  - "Eiji Watanabe"
+  - "Laboratory of Neurophysiology, National Institute for Basic Biology, Okazaki, Japan"
+  - "ORCID 0000-0001-9089-8122"
+date: "1 January 2027"
 lang: en
 ---
 
