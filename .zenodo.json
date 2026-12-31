@@ -1,0 +1,27 @@
+{
+  "title": "Real motion and illusory motion in connectome-constrained networks: data, trained networks and code",
+  "description": "Measurements for 130 connectome-constrained networks (FlyVis), 80 networks trained for this study, and all code for the paper 'Connectome-constrained networks that report real motion more accurately show larger illusory motion in static patterns'.",
+  "creators": [
+    {
+      "name": "Watanabe, Eiji",
+      "orcid": "0000-0001-9089-8122"
+    }
+  ],
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "motion illusion",
+    "Rotating Snakes",
+    "connectome",
+    "Drosophila",
+    "optic flow",
+    "FlyVis"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/eijwat/Perception-Conjectures",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    }
+  ]
+}

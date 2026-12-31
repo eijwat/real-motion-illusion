@@ -1,0 +1,80 @@
+== Networks and indices
+networks {'Published': 50, 'Trained-1': 40, 'Trained-2': 40} | indices 79
+Published median accuracy (speed 2) 0.84 median illusion magnitude 0.045
+Trained-1 median accuracy (speed 2) 0.82 median illusion magnitude 0.061
+Trained-2 median accuracy (speed 2) 0.83 median illusion magnitude 0.066
+
+== Stage 1, exploration: three-level disks, 79 indices
+Published strongest index accuracy:speed2 0.72 [0.52, 0.85] | permutations reaching the maximum: 0/10000 | 95% point of the chance maximum 0.45
+Trained-1 strongest index accuracy:speed2 0.58 [0.26, 0.83] | permutations reaching the maximum: 52/10000 | 95% point of the chance maximum 0.50
+
+== Stage 1, confirmation in Trained-2 (criterion fixed beforehand: at least 0.31)
+accuracy (speed 2) vs three-level illusion 0.57 [0.29, 0.75]
+validation error partialled out 0.52
+20 networks with the lowest validation error (criterion 0.44): 0.34 p = 0.14
+uniformity_speed2 0.53 p = 0.0004
+mean_direction_speed2 0.20 p = 0.2231
+median mean-direction cosine {'Published': '0.97', 'Trained-1': '0.96', 'Trained-2': '0.97'}
+
+== Disks with shuffled sectors, Trained-2
+mean of the first 10 orders 0.40 [0.12, 0.65] | ordered minus shuffled [-0.10, 0.43]
+rank of the ordered disk among 31 orders 4
+
+== Stage 2: four-level snake
+Published accuracy vs illusion 0.75 [0.55, 0.87] | control 0.28 [-0.03, 0.55] | strongest index accuracy:speed2 0.75 (0/5000 permutations), rank of accuracy:speed2: 1
+Trained-1 accuracy vs illusion 0.66 [0.43, 0.81] | control 0.21 [-0.11, 0.51] | strongest index relative_gain:speed2 0.67 (1/5000 permutations), rank of accuracy:speed2: 3
+Trained-2 accuracy vs illusion 0.62 [0.38, 0.78] | control 0.18 [-0.16, 0.49] | strongest index accuracy:fine 0.68 (0/5000 permutations), rank of accuracy:speed2: 2
+
+== Stage 2: index chosen in two groups, tested in the third
+Published accuracy:speed2 0.75 [0.55, 0.87] | control 0.28 [-0.03, 0.55]
+Trained-1 accuracy:fine 0.50 [0.23, 0.71] | control 0.21 [-0.15, 0.52]
+Trained-2 accuracy:speed2 0.62 [0.38, 0.78] | control 0.18 [-0.16, 0.49]
+
+== Direction of the illusory response (negative = opposite to human perception)
+opposite {'Published': '45/50', 'Trained-1': '38/40', 'Trained-2': '37/40'} total 120
+same as human: 10 of which in the lowest accuracy quarter of their group: 9
+correlation in the opposite-direction networks only {'Published': '0.68', 'Trained-1': '0.62', 'Trained-2': '0.61'}
+
+== All 130 networks (ranks within group): illusion | control | difference
+accuracy:speed2            0.68 [0.55, 0.77] | 0.23 [0.05, 0.40] | 0.45 [0.27, 0.62]
+accuracy:fine              0.63 [0.50, 0.73] | 0.21 [0.02, 0.37] | 0.43 [0.24, 0.62]
+accuracy:noise0.1          0.60 [0.45, 0.69] | 0.15 [-0.03, 0.32] | 0.44 [0.25, 0.61]
+accuracy:turn_back         0.60 [0.45, 0.70] | 0.24 [0.07, 0.41] | 0.35 [0.17, 0.52]
+accuracy:rotation          0.55 [0.40, 0.66] | 0.20 [0.01, 0.37] | 0.35 [0.17, 0.52]
+gain:speed1                0.57 [0.42, 0.69] | 0.30 [0.12, 0.47] | 0.27 [0.08, 0.46]
+gain:speed4                0.11 [-0.06, 0.29] | 0.08 [-0.11, 0.26] | 0.04 [-0.17, 0.25]
+false_response:stationary  0.27 [0.09, 0.44] | 0.26 [0.08, 0.42] | 0.01 [-0.18, 0.21]
+false_response:flicker     0.16 [-0.02, 0.33] | 0.04 [-0.14, 0.21] | 0.13 [-0.07, 0.32]
+
+== All 130 networks: what accuracy consists of, and other explanations
+uniformity_speed2 vs illusion 0.66 [0.53, 0.74]
+mean_direction_speed2 vs illusion 0.23 [0.03, 0.40]
+validation_error vs illusion -0.35 [-0.49, -0.18]
+accuracy vs uniformity 0.94
+accuracy vs illusion, partial for gain:speed1 0.53
+accuracy vs illusion, partial for gain:speed4 0.69
+accuracy vs illusion, partial for validation_error 0.63
+gain by speed {'0.25': '0.55', '0.5': '0.57', '1': '0.57', '2': '0.44', '4': '0.11', '8': '0.17', '16': '0.40'}
+median magnitude, snake and control {'Published': ('0.045', '0.041'), 'Trained-1': ('0.061', '0.051'), 'Trained-2': ('0.066', '0.058')}
+illusion magnitude relative to the decoded speed of real motion at speed 4: median 2.4%
+
+== Without the lowest accuracy quarter of each group
+pooled: 97 networks, illusion 0.51 [0.33, 0.65] | control 0.09 [-0.13, 0.30]
+Published illusion 0.74 [0.53, 0.87] | control 0.28
+Trained-1 illusion 0.40 [0.06, 0.66] | control -0.06
+Trained-2 illusion 0.35 [-0.04, 0.66] | control 0.01
+
+== How much follows from response consistency alone (local magnitudes exchanged among networks)
+illusion = local size x consistency around the ring. accuracy vs consistency 0.70 [0.59, 0.78] | vs local size 0.53 [0.37, 0.66] | local size, partial for consistency 0.10 | consistency, partial for local size 0.55
+Published actual difference 0.51 | exchanged 0.42 [0.27, 0.58] | ratio 0.83
+Trained-1 actual difference 0.49 | exchanged 0.36 [0.21, 0.52] | ratio 0.75
+Trained-2 actual difference 0.49 | exchanged 0.33 [0.14, 0.51] | ratio 0.69
+
+== T4/T5 read-out
+Published cell uniformity vs cell illusion 0.56 p = 0.0000 | vs decoded illusion 0.41 | median direction cosine 0.92
+Trained-1 cell uniformity vs cell illusion 0.48 p = 0.0019 | vs decoded illusion 0.24 | median direction cosine 0.83
+Trained-2 cell uniformity vs cell illusion 0.35 p = 0.0284 | vs decoded illusion 0.17 | median direction cosine 0.93
+
+== Integration step (accuracy averaged over speeds 2 and 4)
+20ms 130 networks 0.63 [0.51, 0.73] {'Published': '0.74', 'Trained-1': '0.55', 'Trained-2': '0.61'}
+5ms 130 networks 0.63 [0.51, 0.73] {'Published': '0.73', 'Trained-1': '0.58', 'Trained-2': '0.62'}

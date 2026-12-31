@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these data, networks or code, please cite the paper and this repository."
+title: "Real motion and illusory motion in connectome-constrained networks: data, trained networks and code"
+type: dataset
+authors:
+  - family-names: Watanabe
+    given-names: Eiji
+    orcid: "https://orcid.org/0000-0001-9089-8122"
+repository-code: "https://github.com/eijwat/real-motion-illusion"
+version: "1.0.0"
